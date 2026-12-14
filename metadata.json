@@ -1,0 +1,6 @@
+{
+  "name": "Dual World",
+  "description": "Unified Swarm, HexCodec Boolean Picture Engine, 32-Cell Dodecahedral/Icosahedral Morphogenesis, 3D Physics, and Cinematic Renderer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

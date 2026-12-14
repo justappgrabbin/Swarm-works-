@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Dual World</string>
+    <string name="nav_world">World</string>
+    <string name="nav_manifold">Dual 32</string>
+    <string name="nav_hexcodec">HexCodec</string>
+    <string name="nav_library">Library</string>
+    <string name="world_subtitle">Unified Cinematic Swarm Pipeline</string>
+    <string name="manifold_subtitle">12 Dodecahedral · 20 Icosahedral Cells</string>
+    <string name="hexcodec_subtitle">6-Line Boolean Material &amp; Particle Field</string>
+    <string name="library_subtitle">Persistent Morphogenesis Formations</string>
+    <string name="action_play">Simulate</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_audio_on">Audio On</string>
+    <string name="action_audio_off">Audio Muted</string>
+    <string name="action_evolve_step">Reward Step</string>
+    <string name="action_evolve_auto">Auto Morph</string>
+    <string name="action_crystallize">Crystallize to World</string>
+    <string name="action_reset_camera">Reset Camera</string>
+</resources>
